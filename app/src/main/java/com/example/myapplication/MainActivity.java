@@ -25,7 +25,6 @@ public class MainActivity extends AppCompatActivity {
 
         Button btn1;
         Button btn2;
-        TextView text1;
         FrameLayout monCadre;
         Spinner sp1;
         ListView list;
