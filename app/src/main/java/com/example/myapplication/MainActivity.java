@@ -58,6 +58,7 @@ public class MainActivity extends AppCompatActivity {
                 Toast.makeText(MainActivity.this, "Voici le : " + btn2.getText(), Toast.LENGTH_SHORT).show();
             }
         });
+
         btn2.setOnClickListener(new View.OnClickListener() {
             @SuppressLint("ResourceAsColor")
             @Override
